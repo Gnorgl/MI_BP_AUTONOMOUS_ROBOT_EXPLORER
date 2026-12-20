@@ -1,0 +1,7 @@
+{
+  "type": "bot_list",
+  "bots": [
+    { "bot_id": "bot-1", "state": "connected" },
+    { "bot_id": "bot-2", "state": "disconnected" }
+  ]
+}
