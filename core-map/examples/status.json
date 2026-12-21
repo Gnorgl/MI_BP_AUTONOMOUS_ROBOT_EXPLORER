@@ -1,5 +1,6 @@
 {
   "type": "status",
   "bot_id": "bot-1",
-  "state": "reached"
+  "state": "reached",
+  "command_id": "cmd-0001"
 }
